@@ -20,8 +20,6 @@
 
 <br/>
 
----
-
 <div align="center">
 
 ```
@@ -38,7 +36,7 @@
 
 ---
 
-## 👨‍💻 &nbsp; About
+## 👨‍💻 &nbsp;About
 
 <table>
 <tr>
@@ -89,7 +87,7 @@ const rohit: Developer = {
 
 ---
 
-## 🛠️ &nbsp; Tech Stack
+## 🛠️ &nbsp;Tech Stack
 
 <div align="center">
 
@@ -146,7 +144,7 @@ Docker Compose<br/>Vercel<br/>Render<br/>Cloud Run<br/>Git · GitHub<br/>Razorpa
 
 ---
 
-## 🏛️ &nbsp; Featured Project
+## 🏛️ &nbsp;Featured Project
 
 <div align="center">
 
@@ -162,7 +160,7 @@ Docker Compose<br/>Vercel<br/>Render<br/>Cloud Run<br/>Git · GitHub<br/>Razorpa
 
 [![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-aceerp.vercel.app-7C3AED?style=for-the-badge&labelColor=0D0D0D)](https://aceerp.vercel.app)
 &nbsp;&nbsp;
-[![Source Code](https://img.shields.io/badge/🔎_Source_Code-Roul--max/ERP-24292F?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D)](https://github.com/Roul-max/ERP)
+[![Source Code](https://img.shields.io/badge/🔎_Source_Code-Roul--max%2FERP-24292F?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D)](https://github.com/Roul-max/ERP)
 
 <br/>
 
@@ -172,9 +170,9 @@ Docker Compose<br/>Vercel<br/>Render<br/>Cloud Run<br/>Git · GitHub<br/>Razorpa
 <tr>
 <td align="center" width="33%">
 
-<img src="https://img.shields.io/badge/🔴_ADMIN-Full_System_Control-DC2626?style=for-the-badge&labelColor=1a0000" />
+![Admin](https://img.shields.io/badge/🔴_ADMIN-Full_System_Control-DC2626?style=for-the-badge&labelColor=1a0000)
 
-<br/><br/>
+<br/>
 
 Students & Enrolment<br/>
 Academics & Scheduler<br/>
@@ -192,9 +190,9 @@ Documents
 </td>
 <td align="center" width="33%">
 
-<img src="https://img.shields.io/badge/🟡_FACULTY-Teaching_Operations-D97706?style=for-the-badge&labelColor=1a1000" />
+![Faculty](https://img.shields.io/badge/🟡_FACULTY-Teaching_Operations-D97706?style=for-the-badge&labelColor=1a1000)
 
-<br/><br/>
+<br/>
 
 My Courses<br/>
 Mark Attendance<br/>
@@ -205,9 +203,9 @@ Course Analytics<br/>
 </td>
 <td align="center" width="33%">
 
-<img src="https://img.shields.io/badge/🟢_STUDENT-Personal_Dashboard-16A34A?style=for-the-badge&labelColor=001a00" />
+![Student](https://img.shields.io/badge/🟢_STUDENT-Personal_Dashboard-16A34A?style=for-the-badge&labelColor=001a00)
 
-<br/><br/>
+<br/>
 
 My Courses<br/>
 Attendance Records<br/>
@@ -271,13 +269,13 @@ Profile Management<br/>
 <tr>
 <td width="50%" valign="top">
 
-#### 🔐 &nbsp; RBAC in middleware, not the UI
+#### 🔐 &nbsp;RBAC in middleware, not the UI
 Role checks live on every Express route. The client cannot bypass them by manipulating state or calling endpoints directly. Roles are a server concern — always.
 
 </td>
 <td width="50%" valign="top">
 
-#### ✅ &nbsp; Zod on every single route
+#### ✅ &nbsp;Zod on every single route
 Malformed payloads are rejected before they ever reach the service layer. The service layer operates on guaranteed-valid, typed data — no defensive checks inside business logic.
 
 </td>
@@ -285,13 +283,13 @@ Malformed payloads are rejected before they ever reach the service layer. The se
 <tr>
 <td width="50%" valign="top">
 
-#### 🏗️ &nbsp; Thin controllers, typed services
+#### 🏗️ &nbsp;Thin controllers, typed services
 All business logic lives in typed service classes. Controllers are one-liners that call a service and return the result. This is what makes the Vitest suite clean, fast and maintainable.
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔑 &nbsp; Short-lived JWT + server-side refresh
+#### 🔑 &nbsp;Short-lived JWT + server-side refresh
 Access tokens expire fast. The refresh flow runs entirely server-side. Credentials are never exposed to the client at any point in the lifecycle.
 
 </td>
@@ -299,7 +297,7 @@ Access tokens expire fast. The refresh flow runs entirely server-side. Credentia
 <tr>
 <td colspan="2" valign="top">
 
-#### 📦 &nbsp; Independent containers + typed contracts
+#### 📦 &nbsp;Independent containers + typed contracts
 Frontend and backend are separate Docker services orchestrated with Compose — independently deployable and scalable. Shared TypeScript contracts between the API client and backend response shapes eliminate an entire class of runtime type errors.
 
 </td>
@@ -316,7 +314,7 @@ Frontend and backend are separate Docker services orchestrated with Compose — 
 
 ---
 
-## 🔭 &nbsp; Currently Building
+## 🔭 &nbsp;Currently Building
 
 <div align="center">
 
@@ -375,11 +373,8 @@ Enterprise teams waste hours on manual data tasks — pulling reports, cross-ref
      │               │
   ┌──▼──────┐  ┌─────▼──────────────┐
   │ Gemini  │  │  Tool Integrations │
-  │  Flash  │  │  ─────────────── │
-  └─────────┘  │  Google Drive      │
-               │  Google Sheets     │
-               │  Gmail             │
-               │  Web Search        │
+  │  Flash  │  │  Drive · Sheets    │
+  └─────────┘  │  Gmail · Web       │
                │  PostgreSQL        │
                └────────────────────┘
 ```
@@ -398,7 +393,7 @@ Enterprise teams waste hours on manual data tasks — pulling reports, cross-ref
 
 ---
 
-## 💡 &nbsp; Engineering Principles
+## 💡 &nbsp;Engineering Principles
 
 <br/>
 
@@ -407,7 +402,9 @@ Enterprise teams waste hours on manual data tasks — pulling reports, cross-ref
 <tr>
 <td align="center" width="25%" valign="top">
 
-<img src="https://img.shields.io/badge/01-7C3AED?style=for-the-badge&labelColor=0D0D0D" />
+![01](https://img.shields.io/badge/01-SERVER_TRUTH-7C3AED?style=for-the-badge&labelColor=0D0D0D)
+
+<br/>
 
 **Server Truth**
 
@@ -416,7 +413,9 @@ Prices, totals and permissions are always validated server-side. The client is a
 </td>
 <td align="center" width="25%" valign="top">
 
-<img src="https://img.shields.io/badge/02-7C3AED?style=for-the-badge&labelColor=0D0D0D" />
+![02](https://img.shields.io/badge/02-DETERMINISTIC-7C3AED?style=for-the-badge&labelColor=0D0D0D)
+
+<br/>
 
 **Deterministic Logic**
 
@@ -425,7 +424,9 @@ AI handles language and patterns. Numbers, access rules and financial calculatio
 </td>
 <td align="center" width="25%" valign="top">
 
-<img src="https://img.shields.io/badge/03-7C3AED?style=for-the-badge&labelColor=0D0D0D" />
+![03](https://img.shields.io/badge/03-CONSTRAIN_AI-7C3AED?style=for-the-badge&labelColor=0D0D0D)
+
+<br/>
 
 **Constrain AI**
 
@@ -434,7 +435,9 @@ Structured schemas, validation on every response, retry on malformed output, ful
 </td>
 <td align="center" width="25%" valign="top">
 
-<img src="https://img.shields.io/badge/04-7C3AED?style=for-the-badge&labelColor=0D0D0D" />
+![04](https://img.shields.io/badge/04-AUTH_FIRST-7C3AED?style=for-the-badge&labelColor=0D0D0D)
+
+<br/>
 
 **Auth First**
 
@@ -449,7 +452,7 @@ RBAC and audit trails are designed in from day one. Bolting them on later means 
 
 ---
 
-## 📊 &nbsp; GitHub Stats
+## 📊 &nbsp;GitHub Stats
 
 <div align="center">
 
@@ -472,17 +475,12 @@ RBAC and audit trails are designed in from day one. Bolting them on later means 
 
 <br/><br/>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Roul-max&bg_color=0D1117&color=A78BFA&line=7C3AED&point=ffffff&area=true&hide_border=true)](https://github.com/Roul-max)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Roul-max&bg_color=0D1117&color=A78BFA&line=7C3AED&point=ffffff&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Roul-max&bg_color=FAFAFA&color=7C3AED&line=7C3AED&point=4c1d95&area=true&hide_border=true" alt="Activity Graph" />
+</picture>
 
-</div>
-
-<br/>
-
----
-
-## 🏆 &nbsp; GitHub Trophies
-
-<div align="center">
+<br/><br/>
 
 [![Trophies](https://github-profile-trophy.vercel.app/?username=Roul-max&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/Roul-max)
 
@@ -492,20 +490,20 @@ RBAC and audit trails are designed in from day one. Bolting them on later means 
 
 ---
 
-## 🎓 &nbsp; Education & Certification
+## 🎓 &nbsp;Education & Certification
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🏫 B.Tech — Computer Science & Engineering (AI)**
-IIMT College of Engineering, Greater Noida
+**🏫 B.Tech — Computer Science & Engineering (AI)**<br/>
+IIMT College of Engineering, Greater Noida<br/>
 Class of 2026
 
 </td>
 <td width="50%" valign="top">
 
-**📜 Java Full-Stack Developer Certification**
+**📜 Java Full-Stack Developer Certification**<br/>
 Croma Campus Pvt. Ltd.
 
 </td>
@@ -518,7 +516,7 @@ Croma Campus Pvt. Ltd.
 
 <div align="center">
 
-### 📬 &nbsp; Let's Connect
+### 📬 &nbsp;Let's Connect
 
 *Open to SDE and Full Stack roles — the quickest way to reach me:*
 
