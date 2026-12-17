@@ -1,140 +1,182 @@
-# Rohit Kumar — Full Stack Developer
+<div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-roulportfolio.vercel.app-7C3AED?style=flat-square&logo=vercel&logoColor=white&labelColor=18181B)](https://roulportfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-roul--max-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=18181B)](https://linkedin.com/in/roul-max)
-[![Email](https://img.shields.io/badge/Email-rohitkumarrrx%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=18181B)](mailto:rohitkumarrrx@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=12&section=header&text=Rohit%20Kumar&fontSize=52&fontColor=fff&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%94%20Backend-first%2C%20AI-integrated%2C%20Production-ready&descSize=16&descAlignY=58&descColor=ccc" width="100%" />
 
-Full stack developer focused on **secure backends, relational data integrity, and structured LLM integration**. I build complete products — auth, RBAC, payments, AI pipelines, deployments — and I care about the parts that break in production.
+<br/>
 
-B.Tech CSE (AI) · IIMT College of Engineering, Greater Noida · Class of 2026 · Open to SDE and Full Stack roles.
+[![Portfolio](https://img.shields.io/badge/Portfolio-roulportfolio.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D0D0D)](https://roulportfolio.vercel.app)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-roul--max-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D)](https://linkedin.com/in/roul-max)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-rohitkumarrrx@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0D0D)](mailto:rohitkumarrrx@gmail.com)
+
+<br/>
+
+</div>
 
 ---
 
-## Stack
+### About
 
-| Layer | Technologies |
+I build complete web products — from database schema to deployed UI. My focus is on the backend layer that most people skip: auth that's actually secure, RBAC that lives in middleware not the UI, validation before data ever touches the database, and AI integrations that are structured and auditable rather than a thin prompt wrapper.
+
+Currently finishing **B.Tech CSE (AI)** at IIMT College of Engineering, Greater Noida · Class of 2026.
+Open to **SDE** and **Full Stack** roles.
+
+---
+
+### Tech Stack
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,postgres,mongodb,supabase,firebase,tailwind,vite,docker,git,vercel&perline=7&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,postgres,mongodb,supabase,firebase,tailwind,vite,docker,git,vercel&perline=7&theme=light" alt="Tech stack icons" />
+</picture>
+
+</div>
+
+<br/>
+
+| | |
 |:--|:--|
-| Frontend | React, Next.js (App Router), TypeScript, Tailwind CSS, Vite, Framer Motion |
-| Backend | Node.js, Express.js, REST APIs, JWT, RBAC, WebSockets |
-| Databases | PostgreSQL, MongoDB, Supabase, Firebase Firestore |
-| AI / LLM | Google Gemini (`@google/genai`), schema-constrained JSON, TTS, voice interfaces |
-| Payments | Razorpay |
-| DevOps | Docker Compose, Vercel, Render, Cloud Run |
+| **Frontend** | React · Next.js App Router · TypeScript · Tailwind CSS · Vite · Framer Motion |
+| **Backend** | Node.js · Express · REST APIs · JWT · RBAC · WebSockets · Zod |
+| **Databases** | PostgreSQL · MongoDB · Supabase · Firebase Firestore |
+| **AI / LLM** | Google Gemini · schema-constrained JSON · TTS · voice interfaces |
+| **Payments** | Razorpay |
+| **DevOps** | Docker Compose · Vercel · Render · Cloud Run |
 
 ---
 
-## Featured Project
+### Featured Project
 
-### [ERP](https://github.com/Roul-max/ERP) · College Enterprise Resource Planning Platform
+<div align="center">
 
-> **Live → [aceerp.vercel.app](https://aceerp.vercel.app)**
+### 🏛️ [ERP — College Enterprise Resource Planning](https://github.com/Roul-max/ERP)
 
-A full-scale, multi-role ERP system for college operations. Three distinct role surfaces — Admin, Faculty, Student — each with their own route tree and permission boundary, enforced at the API layer. Frontend and backend are independent containerised services orchestrated with Docker Compose.
+[![Live](https://img.shields.io/badge/Live%20Demo-aceerp.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D0D0D)](https://aceerp.vercel.app)
+&nbsp;
+[![Repo](https://img.shields.io/badge/Source%20Code-Roul--max%2FERP-24292F?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D)](https://github.com/Roul-max/ERP)
 
-```mermaid
-flowchart TD
-    subgraph Client ["Frontend · React + Vite + TypeScript"]
-        A1[Admin Portal]
-        A2[Faculty Portal]
-        A3[Student Portal]
-    end
+</div>
 
-    subgraph Server ["Backend · Express + TypeScript"]
-        B1[JWT Auth middleware]
-        B2[RBAC middleware]
-        B3[Zod validators]
-        B4[Service layer]
-        B5[Test suite · Vitest]
-    end
+A production-grade, multi-role ERP platform for college operations. Three completely isolated role surfaces — **Admin**, **Faculty**, **Student** — each with their own route tree, permission boundary, and data scope. Frontend and backend are independent containerised services; neither knows how the other is deployed.
 
-    subgraph Data ["Data"]
-        C1[(PostgreSQL)]
-    end
-
-    Client -->|REST| B1 --> B2 --> B3 --> B4 --> C1
+```
+┌─────────────────────────────────────────────────────────────┐
+│  Frontend  ·  React + Vite + TypeScript                     │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
+│  │ Admin Portal │  │Faculty Portal│  │Student Portal│      │
+│  └──────┬───────┘  └──────┬───────┘  └──────┬───────┘      │
+└─────────┼─────────────────┼─────────────────┼──────────────┘
+          │                 │                 │  REST
+┌─────────▼─────────────────▼─────────────────▼──────────────┐
+│  Backend  ·  Express + TypeScript                           │
+│                                                             │
+│  JWT Auth  →  RBAC Middleware  →  Zod Validators            │
+│                                    ↓                        │
+│                             Service Layer                   │
+│                                    ↓                        │
+│                            PostgreSQL                       │
+│                                                             │
+│  Test Suite · Vitest  (auth, students, attendance,          │
+│                         exams, finance, analytics)          │
+└─────────────────────────────────────────────────────────────┘
 ```
 
-**Modules**
+**Module coverage**
 
 | Domain | Admin | Faculty | Student |
 |:--|:--|:--|:--|
-| Students | Full CRUD, enrolment | — | Profile, results |
-| Academics | Course management, scheduler | My courses, mark attendance | My courses, attendance |
-| Exams | Create, schedule, publish | Grade submissions | View results |
-| Finance | Fee records, payroll | — | Fee status, payment history |
-| HR & Payroll | Staff records, salary runs | — | — |
-| Library | Book inventory, issue/return | — | — |
-| Hostel | Room allocation, occupancy | — | — |
-| Analytics | Enrolment trends, revenue, attendance rates | — | — |
+| Students | Full CRUD · enrolment | — | Profile · results |
+| Academics | Course management · scheduler | My courses · mark attendance | My courses · attendance |
+| Exams | Create · schedule · publish | Grade submissions | View results |
+| Finance | Fee records · payroll | — | Fee status · payment history |
+| HR & Payroll | Staff records · salary runs | — | — |
+| Library | Book inventory · issue/return | — | — |
+| Hostel | Room allocation · occupancy | — | — |
+| Analytics | Enrolment trends · revenue · attendance rates | — | — |
 | AI Insights | Gemini-powered institutional summaries | — | — |
-| Reports | Exportable academic and financial reports | — | — |
+| Reports | Exportable academic & financial reports | — | — |
 | Audit Log | Full action trail across all roles | — | — |
-| Communication | Announcements, notifications | — | — |
-| Documents | Upload, manage, distribute | — | — |
+| Communication | Announcements · notifications | — | — |
+| Documents | Upload · manage · distribute | — | — |
 
-**Architecture decisions**
+**Key decisions**
 
-- **Separate containers** — frontend and backend are independently deployable; no monolith coupling
-- **RBAC at the API layer** — role checks live in Express middleware, not in the UI; the client cannot bypass them
-- **Zod validation on every route** — malformed payloads are rejected before they reach the service layer
-- **Service layer isolation** — controllers are thin; all business logic lives in typed service classes, making the test suite straightforward
-- **JWT with short-lived access tokens** — refresh flow handled server-side without exposing credentials to the client
-- **Typed end-to-end** — shared TypeScript contracts between frontend API client and backend response shapes eliminate a class of runtime errors
-- **Test coverage** — Vitest suites for auth, students, attendance, exams, finance, and analytics
+> **RBAC lives in middleware, not the UI.** Role checks are enforced on every Express route. The client cannot bypass them by manipulating state or calling endpoints directly.
+
+> **Zod on every route.** Malformed payloads are rejected before they reach the service layer. The service layer never receives unvalidated input.
+
+> **Thin controllers, typed services.** All business logic lives in typed service classes. Controllers are one-liners. This is what makes the Vitest suite straightforward to write and maintain.
+
+> **JWT with short-lived access tokens.** Refresh flow is handled server-side. Credentials are never exposed to the client.
+
+> **Typed end-to-end.** Shared TypeScript contracts between the frontend API client and backend response shapes. A whole class of runtime errors simply doesn't exist.
 
 `TypeScript` `React` `Vite` `Tailwind CSS` `Node.js` `Express` `PostgreSQL` `JWT` `RBAC` `Zod` `Docker Compose` `Vitest` `Gemini`
 
-[Source code](https://github.com/Roul-max/ERP) · [Live demo](https://aceerp.vercel.app)
-
 ---
 
-## Currently Building
+### Currently Building
 
-### CloudOps AI Agent · Enterprise Multi-Agent Platform
+**CloudOps AI Agent** — an enterprise multi-agent platform that takes a natural-language request and executes it with real tools: finding files, summarising data, flagging anomalies, writing to Sheets.
 
-An agent that takes a natural-language request — "find last month's sales report, flag unusual drops, create a summary Sheet" — and executes it using real tools.
-
-```mermaid
-flowchart LR
-    A[Next.js UI] --> B[FastAPI]
-    B --> C[Google ADK / LangGraph]
-    C --> D[Gemini]
-    C --> E[(PostgreSQL)]
-    C --> F[Drive · Sheets · Gmail · Web]
+```
+Next.js UI  →  FastAPI  →  Google ADK / LangGraph  →  Gemini
+                                    ↓
+                          PostgreSQL · Drive · Sheets · Gmail
 ```
 
-Design goals: multi-agent orchestration, tool calling, RBAC, audit logs, agent memory, human-in-the-loop approval for sensitive actions, agent evaluation, Cloud Run deployment.
+Design goals: multi-agent orchestration · tool calling · RBAC · audit logs · agent memory · human-in-the-loop approval · agent evaluation · Cloud Run deployment.
 
 `Next.js` `FastAPI` `Google ADK` `LangGraph` `Gemini` `PostgreSQL` `Cloud Run`
 
 ---
 
-## Engineering Principles
+### Engineering Principles
 
-**Server is the source of truth.** Prices, totals and permissions are always validated server-side. The client is a display layer.
+**The server is the source of truth.**
+Prices, totals and permissions are always computed and validated server-side. The client is a display layer — it can lie, and the server assumes it will.
 
-**Business logic stays deterministic.** AI handles language and pattern recognition. Numbers, access rules and financial calculations live in plain, testable code.
+**Business logic stays deterministic.**
+AI handles language and pattern recognition. Numbers, access rules and financial calculations live in plain, testable code that doesn't hallucinate.
 
-**Constrain AI output before persisting.** Structured response schemas, validation on every response, retry on malformed output, full interaction log for auditability.
+**Constrain AI output before persisting.**
+Structured response schemas, validation on every response, retry on malformed output, full interaction log for auditability. AI is a component, not a black box.
 
-**Auth and roles are architecture, not afterthought.** RBAC and audit trails are designed in from day one, not bolted on later.
-
----
-
-## Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Roul-max&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9" />
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=Roul-max&show_icons=true&hide_border=true&count_private=true&bg_color=FFFFFF&title_color=7C3AED&icon_color=7C3AED&text_color=24292F" alt="GitHub stats" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Roul-max&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" />
-    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roul-max&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=7C3AED&text_color=24292F" alt="Top languages" />
-  </picture>
-</p>
+**Auth and roles are architecture, not afterthought.**
+RBAC and audit trails are designed in from day one. Bolting them on later means you missed something.
 
 ---
 
-<sub>Ghaziabad, Uttar Pradesh, India · [rohitkumarrrx@gmail.com](mailto:rohitkumarrrx@gmail.com) · [linkedin.com/in/roul-max](https://linkedin.com/in/roul-max)</sub>
+### Stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Roul-max&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9&ring_color=7C3AED" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Roul-max&show_icons=true&hide_border=true&count_private=true&bg_color=FAFAFA&title_color=7C3AED&icon_color=7C3AED&text_color=24292F&ring_color=7C3AED" alt="GitHub stats" />
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Roul-max&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9&langs_count=6" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roul-max&layout=compact&hide_border=true&bg_color=FAFAFA&title_color=7C3AED&text_color=24292F&langs_count=6" alt="Top languages" />
+</picture>
+
+<br/><br/>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Roul-max&hide_border=true&background=0D1117&ring=7C3AED&fire=8B5CF6&currStreakLabel=8B5CF6&sideLabels=C9D1D9&dates=6B7280&currStreakNum=FFFFFF&sideNums=FFFFFF&theme=dark)](https://git.io/streak-stats)
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Ghaziabad, Uttar Pradesh, India &nbsp;·&nbsp; <a href="mailto:rohitkumarrrx@gmail.com">rohitkumarrrx@gmail.com</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/roul-max">linkedin.com/in/roul-max</a></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=12&section=footer" width="100%" />
+
+</div>
