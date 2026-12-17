@@ -25,28 +25,66 @@ B.Tech CSE (AI) · IIMT College of Engineering, Greater Noida · Class of 2026 �
 
 ## Featured Project
 
-### [ACE-ERP](https://github.com/Roul-max/ACE-ERP) · Multi-Module Enterprise Resource Planning
+### [ERP](https://github.com/Roul-max/ERP) · College Enterprise Resource Planning Platform
 
-A production-grade ERP system built with a clean separation of concerns: the frontend and backend are independent services, each containerised and deployable on their own. Authentication is JWT-based with role-based access control enforced at the API layer — roles are not a UI concern.
+> **Live → [aceerp.vercel.app](https://aceerp.vercel.app)**
+
+A full-scale, multi-role ERP system for college operations. Three distinct role surfaces — Admin, Faculty, Student — each with their own route tree and permission boundary, enforced at the API layer. Frontend and backend are independent containerised services orchestrated with Docker Compose.
 
 ```mermaid
-flowchart LR
-    A[React + TypeScript UI] --> B[Express REST API]
-    B --> C[RBAC middleware]
-    C --> D[Business logic services]
-    D --> E[(PostgreSQL)]
-    B --> F[JWT auth]
+flowchart TD
+    subgraph Client ["Frontend · React + Vite + TypeScript"]
+        A1[Admin Portal]
+        A2[Faculty Portal]
+        A3[Student Portal]
+    end
+
+    subgraph Server ["Backend · Express + TypeScript"]
+        B1[JWT Auth middleware]
+        B2[RBAC middleware]
+        B3[Zod validators]
+        B4[Service layer]
+        B5[Test suite · Vitest]
+    end
+
+    subgraph Data ["Data"]
+        C1[(PostgreSQL)]
+    end
+
+    Client -->|REST| B1 --> B2 --> B3 --> B4 --> C1
 ```
 
-**Key decisions:**
-- Separate containers for frontend and backend — no monolith coupling, each scales independently
-- RBAC enforced server-side on every protected route, not just hidden in the UI
-- JWT with short-lived access tokens; refresh flow handled without exposing credentials to the client
-- Typed end-to-end with TypeScript — shared contracts between layers reduce runtime surprises
+**Modules**
 
-`TypeScript` `Node.js` `Express` `JWT` `RBAC` `PostgreSQL` `Docker Compose`
+| Domain | Admin | Faculty | Student |
+|:--|:--|:--|:--|
+| Students | Full CRUD, enrolment | — | Profile, results |
+| Academics | Course management, scheduler | My courses, mark attendance | My courses, attendance |
+| Exams | Create, schedule, publish | Grade submissions | View results |
+| Finance | Fee records, payroll | — | Fee status, payment history |
+| HR & Payroll | Staff records, salary runs | — | — |
+| Library | Book inventory, issue/return | — | — |
+| Hostel | Room allocation, occupancy | — | — |
+| Analytics | Enrolment trends, revenue, attendance rates | — | — |
+| AI Insights | Gemini-powered institutional summaries | — | — |
+| Reports | Exportable academic and financial reports | — | — |
+| Audit Log | Full action trail across all roles | — | — |
+| Communication | Announcements, notifications | — | — |
+| Documents | Upload, manage, distribute | — | — |
 
-[Source code](https://github.com/Roul-max/ACE-ERP)
+**Architecture decisions**
+
+- **Separate containers** — frontend and backend are independently deployable; no monolith coupling
+- **RBAC at the API layer** — role checks live in Express middleware, not in the UI; the client cannot bypass them
+- **Zod validation on every route** — malformed payloads are rejected before they reach the service layer
+- **Service layer isolation** — controllers are thin; all business logic lives in typed service classes, making the test suite straightforward
+- **JWT with short-lived access tokens** — refresh flow handled server-side without exposing credentials to the client
+- **Typed end-to-end** — shared TypeScript contracts between frontend API client and backend response shapes eliminate a class of runtime errors
+- **Test coverage** — Vitest suites for auth, students, attendance, exams, finance, and analytics
+
+`TypeScript` `React` `Vite` `Tailwind CSS` `Node.js` `Express` `PostgreSQL` `JWT` `RBAC` `Zod` `Docker Compose` `Vitest` `Gemini`
+
+[Source code](https://github.com/Roul-max/ERP) · [Live demo](https://aceerp.vercel.app)
 
 ---
 
