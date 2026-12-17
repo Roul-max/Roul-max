@@ -6,7 +6,7 @@
 
 Full stack developer focused on **secure backends, relational data integrity, and structured LLM integration**. I build complete products — auth, RBAC, payments, AI pipelines, deployments — and I care about the parts that break in production.
 
-Currently finishing B.Tech CSE (AI) at IIMT College of Engineering, Greater Noida · Class of 2026. Open to SDE and Full Stack roles.
+B.Tech CSE (AI) · IIMT College of Engineering, Greater Noida · Class of 2026 · Open to SDE and Full Stack roles.
 
 ---
 
@@ -23,78 +23,30 @@ Currently finishing B.Tech CSE (AI) at IIMT College of Engineering, Greater Noid
 
 ---
 
-## Projects
+## Featured Project
 
-### [Rayeva-AI](https://github.com/Roul-max/Rayeva-AI) · Sustainable Commerce Platform
-[Live](https://rayeva-ai.vercel.app)
+### [ACE-ERP](https://github.com/Roul-max/ACE-ERP) · Multi-Module Enterprise Resource Planning
 
-AI-powered e-commerce platform where catalog intelligence and impact reporting are automated, but business logic stays deterministic.
-
-The core design decision: AI never computes numbers. Carbon avoided and plastic saved are calculated by backend rules; Gemini only renders them into a human-readable statement. Every AI call is schema-constrained, validated before persistence, retried up to twice on malformed output, and logged with prompt, raw response, timestamp and status.
+A production-grade ERP system built with a clean separation of concerns: the frontend and backend are independent services, each containerised and deployable on their own. Authentication is JWT-based with role-based access control enforced at the API layer — roles are not a UI concern.
 
 ```mermaid
 flowchart LR
-    A[React + Vite] --> B[Express controllers]
-    B --> C[Business-logic services]
-    C --> D[Gemini · responseSchema]
-    D --> E[Validation + retry ≤2x]
-    E --> F[(Firestore)]
+    A[React + TypeScript UI] --> B[Express REST API]
+    B --> C[RBAC middleware]
+    C --> D[Business logic services]
+    D --> E[(PostgreSQL)]
+    B --> F[JWT auth]
 ```
 
-`React` `Vite` `Tailwind CSS` `Node.js` `Express` `Gemini` `Firestore`
+**Key decisions:**
+- Separate containers for frontend and backend — no monolith coupling, each scales independently
+- RBAC enforced server-side on every protected route, not just hidden in the UI
+- JWT with short-lived access tokens; refresh flow handled without exposing credentials to the client
+- Typed end-to-end with TypeScript — shared contracts between layers reduce runtime surprises
 
----
+`TypeScript` `Node.js` `Express` `JWT` `RBAC` `PostgreSQL` `Docker Compose`
 
-### [Papriwala](https://github.com/Roul-max/Papriwala) · Production POS & Digital Ordering
-
-Live point-of-sale system for a retail sweets shop. Real orders, real money, real staff.
-
-Hardened for production: server-validated order totals (client totals are never trusted), atomic stock decrements via a Postgres RPC to prevent overselling under concurrent load, bcrypt-hashed credentials, WebSocket order updates, and thermal printer + cash drawer integration through QZ Tray.
-
-`Next.js` `TypeScript` `Supabase` `PostgreSQL` `WebSockets` `RBAC`
-
----
-
-### [ACE-ERP](https://github.com/Roul-max/ACE-ERP) · Multi-Module ERP
-
-Multi-module ERP with JWT authentication and role-based access control. Frontend and backend are separate services containerised with Docker Compose — each deployable and scalable independently.
-
-`TypeScript` `JWT` `RBAC` `Docker Compose`
-
----
-
-### [Impulse](https://github.com/Roul-max/Impulse) · E-Commerce Storefront
-[Live](https://impulse-wine-delta.vercel.app)
-
-Full-stack storefront with Razorpay payment integration and a Gemini-powered product assistant. Dedicated backend, client-side routing, typed end-to-end with TypeScript.
-
-`React` `TypeScript` `Vite` `Razorpay` `Gemini`
-
----
-
-### [GharPayy](https://github.com/Roul-max/GharPayy) · Property Rental CRM
-
-Rental property management with Supabase (PostgreSQL) as the data layer and Razorpay for payment collection.
-
-`Supabase` `PostgreSQL` `Razorpay`
-
----
-
-### [Catherine](https://catherine-ai.vercel.app) · Voice-First AI Assistant
-
-Next.js + Gemini assistant with a resilient speech pipeline: Gemini TTS as primary, Web Speech API as automatic fallback. Stays functional when the primary voice service is unavailable.
-
-`Next.js` `Gemini TTS` `Web Speech API`
-
----
-
-### Other
-
-| Project | Description | Stack |
-|:--|:--|:--|
-| [Mine](https://github.com/Roul-max/Mine) | Developer portfolio · [Live](https://roulportfolio.vercel.app) | React, TypeScript, Vite, Tailwind, Framer Motion |
-| [Speech](https://github.com/Roul-max/Speech) | Waveform visualisation + ZIP export, Supabase-backed · [Live](https://speech-orcin-ten.vercel.app) | React, TypeScript, WaveSurfer.js, Supabase |
-| [Quiz-Website](https://github.com/Roul-max/Quiz-Website) | Browser quiz with JS question bank | HTML, CSS, JavaScript |
+[Source code](https://github.com/Roul-max/ACE-ERP)
 
 ---
 
